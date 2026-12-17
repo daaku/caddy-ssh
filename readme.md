@@ -45,7 +45,7 @@ Host myserver
 	ProxyCommand caddy-ssh https://example.com/
 ```
 
-## Curl
+## `curl`
 
 What you already have. Downside is "idle wake-ups" -
 [curl busy polls stdin](https://github.com/curl/curl/pull/17566).
